@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sijjad's site - Login</title>
+</head>
+<body>
+  <h1>sijjad's site</h1>
+  <h2>Login</h2>
+
+  <form>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required><br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <input type="submit" value="Login">
+  </form>
+
+  <h2>Signup</h2>
+
+  <form>
+    <label for="newUsername">New Username:</label>
+    <input type="text" id="newUsername" name="newUsername" required><br><br>
+
+    <label for="newPassword">New Password:</label>
+    <input type="password" id="newPassword" name="newPassword" required><br><br>
+
+    <input type="submit" value="Signup">
+  </form>
+</body>
+</html>
